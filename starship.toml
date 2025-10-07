@@ -1,0 +1,104 @@
+# EXPLANATION: This file is for configuring starship for the Terminal.
+
+# Inserts a blank line between shell prompts
+add_newline = true
+
+# Color definition
+palette = 'favcol'
+
+[palettes.favcol]
+kingsblue = '#004482'
+mint = '#68ffd5'
+orange = '#ffa166'
+poison = '#21da27'
+purple = '#a888ff'
+red = '#ff555c'
+rose = '#ffa198'
+sky = '#88d6ff'
+yellow = '#ffe365'
+
+# AWS
+[aws]
+disabled = true
+
+# Battery
+[battery]
+disabled = true
+
+# C
+[c]
+symbol = '  ' # Options:  /  /  / 
+style = 'kingsblue'
+detect_extensions = ['c', 'h', 'cpp']
+
+# Character
+[character]
+success_symbol = '[󰥭](#ffffff)' # Options: 󰥭 / ▷
+error_symbol = '[󰥭](#f07178)'
+
+# Directory
+[directory]
+style = 'bold sky'
+read_only = ' ' # Options: 輦 /  / 
+read_only_style = 'rose'
+truncation_symbol = '.../'
+
+# Git 
+[git_branch]
+style = 'purple'
+
+# Gradle
+[gradle]
+symbol = ' ' # Options:  /
+style = 'poison'
+
+
+# Java
+[java]
+symbol = ' ' # Options:  /  / 
+style = 'kingsblue'
+
+# JavaScript
+[nodejs]
+symbol = ' ' # Options: 󰎙 /  /  /  / 󰌞 / 
+style = 'yellow'
+
+# Kotlin
+[kotlin]
+symbol = ' ' # Options: 
+style = 'orange'
+
+# Line break
+[line_break]
+disabled = false # set to 'true' if you wanna prompt single lined
+
+# Local IP
+[localip]
+# ssh_only = false
+# format = '@[$localipv4](bold red) '
+# disabled = false
+
+# Lua
+[lua]
+symbol = ' ' # Options:  /
+style = 'kingsblue'
+
+# Python
+[python]
+symbol = ' ' # Alternatives:  / 
+style = 'yellow'
+python_binary = 'python3'
+
+# Ruby
+[ruby]
+symbol = ' ' # Options:  /  /  /  /  
+style = 'red'
+
+# Shell
+[shell]
+
+# Sudo
+[sudo]
+style = 'bold rose'
+symbol = '󰰣 ' # Options: 󰬚 / 󰒠 / 󰐙 / ﬽ / 﫠
+disabled = false
